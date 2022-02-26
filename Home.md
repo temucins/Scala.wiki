@@ -67,13 +67,13 @@ Type :help for more information.
 **Adım-6 Spark'ın Test Edilmesi**
 a ve b adında iki değişken üretip toplama işlemi ile basit anlamda spark'ın çalışıp çalışmadığını kontrol edebilirsiniz.
 
-**scala> val a = 5**
+`**scala> val a = 5**`
 a: Int = 5
 
-**scala> val b = 10**
+`**scala> val b = 10**`
 b: Int = 10
 
-**scala> a+b**
+`**scala> a+b**`
 res0: Int = 15
 
 
